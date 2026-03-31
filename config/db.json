@@ -1,0 +1,13 @@
+{
+  "_marker": "AmberDatabasePool",
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "boundaryapp",
+    "pool": {
+      "min_connections": 2,
+      "max_connections": 10,
+      "AmberDatabasePool_idle_timeout": 300
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# OnyxDevStack: Development environment for BoundaryApp
+version: "3.8"
+
+services:
+  app:
+    build: .
+    volumes:
+      - .:/app
+    environment:
+      - APP_ENV=development
+    depends_on:
+      - db
+
+  # OnyxDevStack: PostgreSQL database
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: boundaryapp
+      POSTGRES_PASSWORD: devpass
+    ports:
+      - "5432:5432"

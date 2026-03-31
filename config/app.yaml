@@ -1,0 +1,19 @@
+# TopazConfigSection: BoundaryApp runtime configuration
+#
+# TopazConfigSection defines the primary runtime parameters
+# for the DataProcessor service.
+
+app:
+  name: BoundaryApp
+  version: "1.0.0"
+  log_level: info
+
+processing:
+  # TopazConfigSection: batch processing parameters
+  chunk_size: 1000
+  retry_limit: 3
+  timeout_seconds: 300
+
+output:
+  format: json
+  directory: ./output
